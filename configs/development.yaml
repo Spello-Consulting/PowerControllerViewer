@@ -19,7 +19,7 @@ Files:
 
 HeartbeatMonitor:
   Enable: True
-  WebsiteURL: https://incidents.betterstack.com/api/v1/heartbeat/zcsNtnEQHRDNWJENvcZc94fx
+  WebsiteURL: https://sydneyapp.desmana-eagle.ts.net:8444/ping/dxtpntnko7fudiehq7rjug/development-testing
   HeartbeatTimeout: 5
   Frequency: 20
 
