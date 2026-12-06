@@ -30,6 +30,7 @@
   --btn-disabled-border: #dddddd;
   --th-bg: #fafbfc;
   --tfoot-bg: #f0f2f5;
+  --row-alt: #f4f5f7;
   --input-bg: #ffffff;
   --indicator-on: #00c853;
   --indicator-off: #000000;
@@ -71,6 +72,7 @@
   --btn-disabled-border: #2a2f3c;
   --th-bg: #20242f;
   --tfoot-bg: #20242f;
+  --row-alt: #21252f;
   --input-bg: #232838;
   --indicator-on: #00c853;
   --indicator-off: #55606f;
@@ -114,6 +116,7 @@
     --btn-disabled-border: #2a2f3c;
     --th-bg: #20242f;
     --tfoot-bg: #20242f;
+    --row-alt: #21252f;
     --input-bg: #232838;
     --indicator-on: #00c853;
     --indicator-off: #55606f;
@@ -500,6 +503,11 @@ header h1 {
 }
 
 .metering-table tr:last-child td { border-bottom: none; }
+
+/* Alternate row shading for readability (issue #50). */
+.metering-table tbody tr:nth-child(even) td {
+  background: var(--row-alt);
+}
 
 /* ── Metering period selector ───────────────────────────────────────────────── */
 
